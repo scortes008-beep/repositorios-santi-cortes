@@ -1,0 +1,28 @@
+body{ background-color:black;
+
+}
+h1,p {text-align:center;
+color:brown;
+}
+.container{ 
+  display: flex;
+background-color:gray;
+width:1450px;
+margin:20px;
+content:center;}
+.container div{
+  background-color: red;
+  margin:10px;
+  padding: 20px;
+  font-size: 24px;
+}
+footer{
+  background-color: gray;
+    
+}
+
+.social a{
+  color:white;
+  margin:0 1rem;
+  font-sized:1.2rem;
+}
